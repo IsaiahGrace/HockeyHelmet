@@ -40,9 +40,6 @@ void setup()
     // you can set transmitter powers from 5 to 23 dBm:
     rf95.setTxPower(5, false);
 
-    ADCSRA &= ~(1 << ADEN);
-    power_adc_disable();
-
     power_timer1_disable();
     power_timer2_disable();
 
